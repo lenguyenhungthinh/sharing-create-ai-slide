@@ -1,10 +1,10 @@
-# ONE Slide Patterns
+# NOVA Slide Patterns
 
-Use this reference after applying `$one-brand-system`.
+Use this reference after applying `$nova-brand-system`.
 
 ## Purpose
 
-This file translates the ONE brand into repeatable slide-building patterns so decks stay consistent across topics and authors.
+This file translates the NOVA Digital brand into repeatable slide-building patterns so decks stay consistent across topics and authors.
 
 ## Core Deck Pattern
 
@@ -19,11 +19,11 @@ For longer decks, insert section-divider slides using the cover-slide language i
 
 ## Cover Slide Pattern
 
-- Background: full ONE magenta
+- Background: full deep indigo (`#1E1B4B`)
 - Title: oversized white, left aligned
-- Supporting text: smaller, lighter, secondary
+- Supporting text: smaller, in light indigo tint (`#C7D2FE`), secondary
 - Right side: pale logo block, large wordmark, or strong brand geometry
-- If `ONE` is rendered as text, it must stay on one line and must not collide with `OCEAN NETWORK EXPRESS` or other supporting labels
+- If `NOVA` is rendered as text, it must stay on one line and must not collide with `NOVA DIGITAL` or other supporting labels
 - Footer: optional and subdued
 
 Use this pattern for:
@@ -36,9 +36,9 @@ Use this pattern for:
 
 - Background: white
 - Logo area: top-left if available
-- Heading: magenta
+- Heading: indigo (`#4F46E5`)
 - Divider: dark horizontal line below header
-- Body: large black list with generous spacing
+- Body: large dark slate list with generous spacing
 - Reviewer notes: red and visually separated from the main outline
 
 Use this pattern for:
@@ -50,9 +50,10 @@ Use this pattern for:
 ## Content Slide Pattern
 
 - Background: white
-- Title: magenta and prominent
+- Title: indigo (`#4F46E5`) and prominent
 - Divider: dark rule near top if the deck uses one consistently
-- Body: dark neutral text
+- Body: dark slate text (`#334155`)
+- Cyan (`#06B6D4`) for labels, tags, or data callouts — used sparingly
 - Footer: small and quiet
 
 Recommended content structures:
@@ -66,7 +67,7 @@ Avoid:
 
 - Tiny text blocks
 - Too many cards on one slide
-- Accent colors competing with magenta
+- Accent colors competing with indigo
 
 ## Reviewer Note Pattern
 
@@ -83,9 +84,9 @@ Avoid:
 
 ## Tone
 
-- Businesslike
+- Modern
 - Direct
 - Confident
 - Minimal ornament
 
-The deck should feel like an internal or executive-facing company artifact, not a startup pitch deck or a generic SaaS template.
+The deck should feel like a polished tech-company artifact — forward-thinking and trustworthy, not a startup pitch deck or a generic SaaS template.

@@ -10,8 +10,8 @@ This workspace supports two types of slide output. Use the right skill for each:
 
 - **`pptx`** — Create `.pptx` files (PowerPoint). Use when the user wants a file they can open in PowerPoint/Keynote or share as an editable deck.
 - **`revealjs`** — Create HTML presentations (reveal.js). Use when the user wants a browser-based slideshow they can present directly or host online. No install required — just open the HTML file.
-- **`one-brand-system`** & **`one-slide-workflow`** — Organization branding skills (ONE brand). Use when applying company branding to slides or other deliverables. Users can customize these to match their own organization's brand.
-- **`skill-creator`** — Use to create or modify skills, e.g., replacing `one-brand-system` with a custom branding skill for a different organization.
+- **`nova-brand-system`** & **`nova-slide-workflow`** — Organization branding skills (NOVA Digital brand). Use when applying company branding to slides or other deliverables. Users can customize these to match their own organization's brand.
+- **`skill-creator`** — Use to create or modify skills, e.g., replacing `nova-brand-system` with a custom branding skill for a different organization.
 
 ## Superpowers Workflow
 
@@ -33,7 +33,7 @@ When a user asks to create a presentation or slides, follow this order:
    - **Browser / Web / Online presentation** → use `revealjs` skill (outputs `HTML`, opens in any browser, no install needed)
    - If unsure, recommend **revealjs** for presenting live and **pptx** for sharing/editing.
 
-3. **Apply branding** — If using ONE brand, invoke `one-brand-system` and `one-slide-workflow`. Otherwise, pick a color palette and font pairing that matches the topic (both skills have guidelines for this).
+3. **Apply branding** — If using NOVA brand, invoke `nova-brand-system` and `nova-slide-workflow`. Otherwise, pick a color palette and font pairing that matches the topic (both skills have guidelines for this).
 
 4. **Create the deck** — Follow the chosen skill's workflow exactly:
    - `pptx`: generate with pptxgenjs or edit a template
