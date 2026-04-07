@@ -10,8 +10,9 @@ This workspace supports two types of slide output. Use the right skill for each:
 
 - **`pptx`** — Create `.pptx` files (PowerPoint). Use when the user wants a file they can open in PowerPoint/Keynote or share as an editable deck.
 - **`revealjs`** — Create HTML presentations (reveal.js). Use when the user wants a browser-based slideshow they can present directly or host online. No install required — just open the HTML file.
-- **`nova-brand-system`** & **`nova-slide-workflow`** — Organization branding skills (NOVA Digital brand). Use when applying company branding to slides or other deliverables. Users can customize these to match their own organization's brand.
-- **`skill-creator`** — Use to create or modify skills, e.g., replacing `nova-brand-system` with a custom branding skill for a different organization.
+- **`mti-style`** *(default brand)* — MTI Technology brand. **Always apply this first** when creating slides or visual deliverables unless the user explicitly requests a different brand. Dark charcoal covers, MTI green titles, yellow accents, MTI logo on every slide.
+- **`nova-brand-system`** & **`nova-slide-workflow`** — NOVA Digital brand. Use only when the user explicitly requests NOVA branding.
+- **`skill-creator`** — Use to create or modify skills, e.g., adding a new brand style for a different organization.
 
 ## Superpowers Workflow
 
@@ -33,7 +34,7 @@ When a user asks to create a presentation or slides, follow this order:
    - **Browser / Web / Online presentation** → use `revealjs` skill (outputs `HTML`, opens in any browser, no install needed)
    - If unsure, recommend **revealjs** for presenting live and **pptx** for sharing/editing.
 
-3. **Apply branding** — If using NOVA brand, invoke `nova-brand-system` and `nova-slide-workflow`. Otherwise, pick a color palette and font pairing that matches the topic (both skills have guidelines for this).
+3. **Apply branding** — By default, apply **MTI Technology branding** using the `mti-style` skill. Load `.claude/skills/mti-style/SKILL.md` and follow its guidelines (MTI green `#00a73c`, dark charcoal `#2e333c`, white content slides, MTI logo on every slide). Only switch to a different brand if the user explicitly requests it (e.g., NOVA: use `nova-brand-system` + `nova-slide-workflow`).
 
 4. **Create the deck** — Follow the chosen skill's workflow exactly:
    - `pptx`: generate with pptxgenjs or edit a template
