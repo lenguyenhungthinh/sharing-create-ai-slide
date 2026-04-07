@@ -1,0 +1,5 @@
+interface:
+  display_name: "ONE Brand System"
+  short_description: "Apply Ocean Network Express brand styling"
+  default_prompt: "Use $one-brand-system to restyle this artifact to match the Ocean Network Express brand."
+  brand_color: "#BD0F72"

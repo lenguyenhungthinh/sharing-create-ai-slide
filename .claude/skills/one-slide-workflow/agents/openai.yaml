@@ -1,0 +1,5 @@
+interface:
+  display_name: "ONE Slide Workflow"
+  short_description: "Create ONE-branded presentation slides"
+  default_prompt: "Use $one-slide-workflow to create or restyle this presentation in the ONE brand."
+  brand_color: "#BD0F72"

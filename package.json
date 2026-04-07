@@ -1,0 +1,9 @@
+{
+  "name": "claude-slide-template",
+  "version": "1.0.0",
+  "description": "Claude Code template for creating AI-powered slide decks (pptx + reveal.js)",
+  "dependencies": {
+    "pptxgenjs": "^3.12.0",
+    "puppeteer": "^24.40.0"
+  }
+}
